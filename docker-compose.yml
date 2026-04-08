@@ -1,0 +1,14 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY}
+      - BACKEND_URL=http://localhost:8000
+      - ENV=production
+    volumes:
+      - app-data:/app/data
+
+volumes:
+  app-data:

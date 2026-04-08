@@ -1,0 +1,28 @@
+# Environment variables
+.env
+
+# Database
+data/*.db
+data/*.sqlite
+assistant.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+build/
+dist/
+*.egg-info/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.dockerignore
